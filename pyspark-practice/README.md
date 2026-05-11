@@ -1,6 +1,23 @@
+# 🚀 PySpark Practice Repository
+
+A professional hands-on PySpark repository covering real-time ETL scenarios, DataFrame transformations, Delta Lake operations, and interview-focused Data Engineering concepts.
+
+## 📌 Topics Covered
+
+* DataFrame Creation & Operations
+* Select, Filter & Transformations
+* Joins & Aggregations
+* Window Functions
+* Incremental Loading
+* SCD Type 2 Implementation
+* Real-Time ETL Scenarios
+* Delta Lake Read/Write Operations
+
+## 📂 Project Structure
+
+```bash
 pyspark-practice/
-│
-├── README.md
+│── README.md
 │
 ├── 01_basics/
 │   ├── create_dataframe.py
@@ -12,35 +29,60 @@ pyspark-practice/
 │   ├── window_functions.py
 │
 ├── 03_real_time_scenarios/
-│   ├── scd_type2.py
 │   ├── incremental_load.py
+│   ├── scd_type2.py
 │
-└── 04_delta_lake/
-    ├── delta_write_read.py
+├── 04_delta_lake/
+│   ├── delta_write_read.py
+```
 
+## 🎯 Purpose
 
+This repository is designed to:
 
+* Strengthen practical PySpark skills
+* Prepare for Data Engineering interviews
+* Understand real-world ETL pipelines
+* Learn Delta Lake fundamentals
+* Practice production-level data transformations
 
-# PySpark Practice Repository
+## ⚡ Tech Stack
 
-This repository contains structured PySpark practice problems covering DataFrame operations, transformations, real-time ETL scenarios, and Delta Lake concepts.
+* PySpark
+* Python
+* Delta Lake
+* Apache Spark
+* Databricks
 
-## Topics Covered
+## ✅ Features
 
-- DataFrame creation
-- Filtering and selecting columns
-- Joins and aggregations
-- Window functions
-- SCD Type 2 implementation
-- Incremental loading
-- Delta Lake basics
+* Beginner to advanced examples
+* Clean and structured code
+* Real-time use cases
+* Interview-oriented scenarios
+* Easy-to-understand implementations
 
-## Purpose
+## 🚀 How to Run
 
-To strengthen hands-on PySpark skills and prepare for Data Engineering interviews.
+```bash
+pip install pyspark
 
-Each file includes:
-- Problem Statement
-- Sample Data
-- Solution Code
-- Explanation
+spark-submit filename.py
+```
+
+## ⭐ Future Enhancements
+
+* Streaming with Structured Streaming
+* Kafka Integration
+* Airflow Pipelines
+* Azure Data Factory Integration
+* CI/CD for Data Pipelines
+
+## 🤝 Contributions
+
+Contributions and suggestions are welcome.
+
+## 📧 Author
+
+RAHUL UJJAWAL
+Software Engineer | Data Engineer
